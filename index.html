@@ -1,364 +1,752 @@
 <!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>이지연 포트폴리오</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-<link rel="stylesheet" href="./style.css" />
-</head>
-<body>
-<div class="progress" id="progress"></div>
-
-<header id="header">
-  <a href="#top" class="logo">Ji yeon<span class="logo-dots"><i></i><i></i><i></i></span></a>
-  <div class="head-right">
-    <a href="#contact" class="btn">Let's Talk</a>
-    <button class="menu-btn" id="menuOpen" aria-label="메뉴 열기"><span></span></button>
-  </div>
-</header>
-
-<nav class="menu" id="menu">
-  <button class="menu-btn menu-close" id="menuClose" aria-label="메뉴 닫기">✕</button>
-  <a href="#about" style="transition-delay:.05s">About</a>
-  <a href="#strengths" style="transition-delay:.1s">Strengths</a>
-  <a href="#works" style="transition-delay:.15s">Works</a>
-  <a href="#career" style="transition-delay:.2s">Career</a>
-  <a href="#contact" style="transition-delay:.25s">Contact</a>
-</nav>
-
-<main id="top">
-  <!-- HERO -->
-  <section class="hero inner">
-    <h1 class="serif-title">
-      <span class="reveal d1" style="display:block">Hello, I'm</span>
-      <span class="reveal d2 l2">Ji yeon Lee</span>
-    </h1>
-    <p class="reveal d3">매사에 함께 고민하며 성장을 추구하는 이지연입니다.<br />
-      글로벌 헬스케어·뷰티 브랜드의 온라인 채널을 운영하며 <strong>일정 조율, 데이터 정리, 문서화</strong>를 맡아 왔습니다.</p>
-      <div class="visual"><video autoplay muted loop playsinline src="./img/white_loop_wide.mp4"></video></div>
-    <div class="scroll-cue reveal d4">SCROLL</div>
-  </section>
-
-  <!-- BEYOND -->
-  <section class="beyond inner" id="about">
-    <h2 class="serif-title reveal">Behind Every Task,<br /><em>The Steady</em> Organizer</h2>
-    <p class="statement reveal d1">숫자로 정리하고, 기록으로 남겨<br /><span class="grad-text">일이 끝까지 흘러가게</span> 만듭니다.</p>
-  </section>
-
-  <!-- VALUES -->
-  <section class="values" id="values">
-    <div class="values-stage">
-      <div class="v-card" id="vCard">
-        <div class="v-blob b1"></div><div class="v-blob b2"></div><div class="v-blob b3"></div>
-        <div class="v-steps">
-          <div class="v-step active">
-            <span class="v-eyebrow">COMMUNICATION</span>
-            <p class="v-title">서로 다른 입장 사이에서 일정과 조건을 맞춥니다.</p>
-            <p class="v-sub">브랜드 본사와 판매 채널 담당자 사이에서 판매가, 지원 규모, 행사 일정을 조율해 왔습니다.</p>
-            <span class="v-num">01</span>
-          </div>
-          <div class="v-step">
-            <span class="v-eyebrow">DATA</span>
-            <p class="v-title">숫자를 정리해 판단할 수 있게 만듭니다.</p>
-            <p class="v-sub">월별 매출과 채널 비중을 엑셀로 정리하고, 월 정산과 영수증 처리까지 직접 마감했습니다.</p>
-            <span class="v-num">02</span>
-          </div>
-          <div class="v-step">
-            <span class="v-eyebrow">RECORD</span>
-            <p class="v-title">누가 이어받아도 알 수 있게 기록합니다.</p>
-            <p class="v-sub">업무마다 상태·마감일·메모를 남기고, 실수가 잦은 일은 체크리스트로 만들어 같은 순서로 확인합니다.</p>
-            <span class="v-num">03</span>
-          </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>이지연 포트폴리오</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="header">
+      <div class="bar">
+        <nav class="gnb" aria-label="주요 메뉴">
+          <a href="#about">About</a>
+          <a href="#strengths">Strengths</a>
+          <a href="#works">Works</a>
+          <a href="#career">Career</a>
+        </nav>
+        <a href="#top" class="logo">Ji yeon Lee</a>
+        <div class="util">
+          <a
+            href="mailto:cs061049@gmail.com"
+            class="icon-btn"
+            aria-label="메일 보내기"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+            </svg>
+          </a>
+          <a
+            href="./file/이력서_이지연.pdf"
+            class="icon-btn"
+            aria-label="이력서 다운로드"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 4v11" />
+              <path d="m7 10.5 5 5 5-5" />
+              <path d="M5 20h14" />
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="icon-btn menu-btn"
+            id="menuOpen"
+            aria-label="메뉴 열기"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
         </div>
-        <div class="v-dots"><i class="on"></i><i></i><i></i></div>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- STRENGTHS -->
-  <section class="services inner" id="strengths">
-    <h2 class="serif-title sec-title reveal">What I Do</h2>
-    <p class="sec-desc reveal d1">사무 업무의 핵심인 기록, 정산, 일정 조율, 문서 작성. 이커머스 현장에서 매일 해 온 일로 보여드립니다.</p>
-    <div class="svc-list">
-      <article class="svc-card">
-        <div>
-          <h3 class="svc-title">업무 관리 &amp; 문서화</h3>
-          <ul class="svc-tags"><li>Google Sheets</li><li>업무 트래킹</li><li>체크리스트</li><li>인수인계</li></ul>
-          <p class="svc-desc">9개월 동안 처리한 업무 259건을 한 장의 시트로 관리했습니다. 일정이 바뀌면 이유까지 적어 두어, 누가 이어받아도 흐름을 알 수 있게 했습니다.</p>
-        </div>
-        <div class="svc-media ph-3"><div class="big">259<small>건</small></div><div class="cap">9개월간 한 장의 시트로 기록·관리한 업무</div></div>
-      </article>
-      <article class="svc-card">
-        <div>
-          <h3 class="svc-title">데이터 정리 &amp; 정산</h3>
-          <ul class="svc-tags"><li>Excel</li><li>매출 집계</li><li>월 정산</li><li>물품가영수증</li></ul>
-          <p class="svc-desc">채널별 월 매출과 비중을 정리해 성과를 숫자로 확인했고, 매달 정산과 영수증 처리를 마감했습니다. 이지어드민·이카운트 같은 업무 시스템도 다뤄 봤습니다.</p>
-        </div>
-        <div class="svc-media ph-2"><div class="big">30<small>+</small></div><div class="cap">매출을 비교·관리한 판매처</div></div>
-      </article>
-      <article class="svc-card">
-        <div>
-          <h3 class="svc-title">커뮤니케이션 &amp; 일정 조율</h3>
-          <ul class="svc-tags"><li>유관 부서 협업</li><li>외부 담당자 응대</li><li>일정 관리</li><li>조건 협의</li></ul>
-          <p class="svc-desc">브랜드 본사의 방향과 플랫폼 담당자의 조건 사이에서 판매가, 쿠폰 지원 규모, 행사 일정을 맞췄습니다. 여러 이해관계자의 요청을 정리해 하나의 일정으로 만드는 일에 익숙합니다.</p>
-        </div>
-        <div class="svc-media ph-1"><div class="big">14<small>개</small></div><div class="cap">동시에 담당한 판매 채널</div></div>
-      </article>
-      <article class="svc-card">
-        <div>
-          <h3 class="svc-title">제안서 &amp; 자료 제작</h3>
-          <ul class="svc-tags"><li>제안서 작성</li><li>Photoshop</li><li>Illustrator</li><li>HTML·CSS</li></ul>
-          <p class="svc-desc">채널별 행사 제안서를 직접 쓰고, 디자인 실무 경력을 살려 필요한 이미지와 자료를 바로 만들어 냈습니다. 보기 좋고 읽기 쉬운 문서를 만드는 데 강점이 있습니다.</p>
-        </div>
-        <div class="svc-media ph-4"><div class="big">37<small>건</small></div><div class="cap">작성한 행사 제안</div></div>
-      </article>
-    </div>
-  </section>
+    <nav class="menu" id="menu" aria-label="전체 메뉴">
+      <button
+        type="button"
+        class="icon-btn menu-close"
+        id="menuClose"
+        aria-label="메뉴 닫기"
+      >
+        ✕
+      </button>
+      <a href="#about">About</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#works">Works</a>
+      <a href="#career">Career</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-  <!-- TOOLS -->
-  <section class="tools">
-    <div class="inner">
-      <h2 class="serif-title sec-title reveal">My Toolkit</h2>
-      <p class="sec-desc reveal d1">업무에 실제로 써 온 도구들입니다. 지금 보고 계신 이 사이트도 HTML·CSS·JavaScript로 직접 디자인하고 코딩했습니다.</p>
-    </div>
-    <div class="marquee">
-      <div class="marquee-track">
-        <span>Excel</span><span>Google Sheets</span><span>이지어드민</span><span>이카운트</span><span>Photoshop</span><span>Illustrator</span><span>HTML·CSS</span><span>jQuery</span>
-        <span>Excel</span><span>Google Sheets</span><span>이지어드민</span><span>이카운트</span><span>Photoshop</span><span>Illustrator</span><span>HTML·CSS</span><span>jQuery</span>
+    <main id="top">
+      <!-- HERO: card slider -->
+      <section class="hero" aria-label="소개">
+        <div class="slider" id="heroSlider">
+          <div class="track">
+            <article class="card card-intro">
+              <div class="intro-text">
+                <span class="hello">Hello, I'm</span>
+                <h1>Ji yeon Lee</h1>
+                <p>
+                  매사에 함께 고민하며 성장을 추구하는 이지연입니다. 글로벌
+                  헬스케어·뷰티 브랜드의 온라인 채널을 운영하며
+                  <strong>일정 조율, 데이터 정리, 문서화</strong>를 맡아
+                  왔습니다.
+                </p>
+              </div>
+            </article>
+            <article class="card card-value v1">
+              <span class="value-num">01</span>
+              <div>
+                <h2 class="value-title">
+                  서로 다른 입장 사이에서 일정과 조건을 맞춥니다.
+                </h2>
+                <p class="value-sub">
+                  브랜드 본사와 판매 채널 담당자 사이에서 판매가, 지원 규모,
+                  행사 일정을 조율해 왔습니다.
+                </p>
+              </div>
+            </article>
+            <article class="card card-value v2">
+              <span class="value-num">02</span>
+              <div>
+                <h2 class="value-title">
+                  숫자를 정리해 판단할 수 있게 만듭니다.
+                </h2>
+                <p class="value-sub">
+                  월별 매출과 채널 비중을 엑셀로 정리하고, 월 정산과 영수증
+                  처리까지 직접 마감했습니다.
+                </p>
+              </div>
+            </article>
+            <article class="card card-value v3">
+              <span class="value-num">03</span>
+              <div>
+                <h2 class="value-title">
+                  누가 이어받아도 알 수 있게 기록합니다.
+                </h2>
+                <p class="value-sub">
+                  업무마다 상태·마감일·메모를 남기고, 실수가 잦은 일은
+                  체크리스트로 만들어 같은 순서로 확인합니다.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="slider-foot container">
+          <div class="track-bar"><i></i></div>
+          <button type="button" class="arrow prev" aria-label="이전 카드">
+            ‹
+          </button>
+          <button type="button" class="arrow next" aria-label="다음 카드">
+            ›
+          </button>
+        </div>
+      </section>
+
+      <!-- STRENGTHS: 4-column grid -->
+      <section class="section container" id="strengths">
+        <div class="sec-head reveal">
+          <h2>What I Do</h2>
+          <p>
+            사무 업무의 핵심인 기록, 정산, 일정 조율, 문서 작성. 이커머스
+            현장에서 매일 해 온 일로 보여드립니다.
+          </p>
+        </div>
+        <div class="grid-4">
+          <article class="item reveal">
+            <div class="item-media ph-3">
+              <span class="badge">01</span>
+              <div class="big">259<small>건</small></div>
+              <div class="cap">9개월간 한 장의 시트로 기록·관리한 업무</div>
+            </div>
+            <div class="item-body">
+              <h3>업무 관리 &amp; 문서화</h3>
+              <p class="item-tags">
+                Google Sheets · 업무 트래킹 · 체크리스트 · 인수인계
+              </p>
+              <p class="item-desc">
+                9개월 동안 처리한 업무 259건을 한 장의 시트로 관리했습니다.
+                일정이 바뀌면 이유까지 적어 두어, 누가 이어받아도 흐름을 알 수
+                있게 했습니다.
+              </p>
+            </div>
+          </article>
+          <article class="item reveal">
+            <div class="item-media ph-2">
+              <span class="badge">02</span>
+              <div class="big">30<small>+</small></div>
+              <div class="cap">매출을 비교·관리한 판매처</div>
+            </div>
+            <div class="item-body">
+              <h3>데이터 정리 &amp; 정산</h3>
+              <p class="item-tags">
+                Excel · 매출 집계 · 월 정산 · 물품가영수증
+              </p>
+              <p class="item-desc">
+                채널별 월 매출과 비중을 정리해 성과를 숫자로 확인했고, 매달
+                정산과 영수증 처리를 마감했습니다. 이지어드민·이카운트 같은 업무
+                시스템도 다뤄 봤습니다.
+              </p>
+            </div>
+          </article>
+          <article class="item reveal">
+            <div class="item-media ph-1">
+              <span class="badge">03</span>
+              <div class="big">14<small>개</small></div>
+              <div class="cap">동시에 담당한 판매 채널</div>
+            </div>
+            <div class="item-body">
+              <h3>커뮤니케이션 &amp; 일정 조율</h3>
+              <p class="item-tags">
+                유관 부서 협업 · 외부 담당자 응대 · 일정 관리 · 조건 협의
+              </p>
+              <p class="item-desc">
+                브랜드 본사의 방향과 플랫폼 담당자의 조건 사이에서 판매가, 쿠폰
+                지원 규모, 행사 일정을 맞췄습니다. 여러 이해관계자의 요청을
+                정리해 하나의 일정으로 만드는 일에 익숙합니다.
+              </p>
+            </div>
+          </article>
+          <article class="item reveal">
+            <div class="item-media ph-4">
+              <span class="badge">04</span>
+              <div class="big">37<small>건</small></div>
+              <div class="cap">작성한 행사 제안</div>
+            </div>
+            <div class="item-body">
+              <h3>제안서 &amp; 자료 제작</h3>
+              <p class="item-tags">
+                제안서 작성 · Photoshop · Illustrator · HTML·CSS
+              </p>
+              <p class="item-desc">
+                채널별 행사 제안서를 직접 쓰고, 디자인 실무 경력을 살려 필요한
+                이미지와 자료를 바로 만들어 냈습니다. 보기 좋고 읽기 쉬운 문서를
+                만드는 데 강점이 있습니다.
+              </p>
+            </div>
+          </article>
+        </div>
+        <div class="more">
+          <a href="#works" class="btn-outline">VIEW WORKS</a>
+        </div>
+      </section>
+
+      <!-- ABOUT + TOOLKIT: split banner -->
+      <section class="section container" id="about">
+        <div class="split reveal">
+          <article class="split-card about">
+            <div class="split-text">
+              <h2>Behind Every Task,<br />The Steady Organizer</h2>
+              <p class="statement">
+                숫자로 정리하고, 기록으로 남겨<br />일이 끝까지 흘러가게
+                만듭니다.
+              </p>
+              <a href="#career" class="btn-outline light">VIEW CAREER</a>
+            </div>
+          </article>
+          <article class="split-card tools">
+            <div class="split-text">
+              <h2>My Toolkit</h2>
+              <ul class="chips">
+                <li>Excel</li>
+                <li>Google Sheets</li>
+                <li>이지어드민</li>
+                <li>이카운트</li>
+                <li>Photoshop</li>
+                <li>Illustrator</li>
+                <li>HTML·CSS</li>
+                <li>jQuery</li>
+              </ul>
+              <p>
+                업무에 실제로 써 온 도구들입니다. 지금 보고 계신 이 사이트도
+                HTML·CSS·JavaScript로 직접 디자인하고 코딩했습니다.
+              </p>
+              <a href="#works" class="btn-outline">VIEW WORKS</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- WORKS: 3-column cases -->
+      <section class="section container" id="works">
+        <div class="sec-head reveal">
+          <h2>Selected Works</h2>
+          <p>
+            실제 업무 데이터로 확인한 결과입니다. 금액은 공개하지 않고 비율과
+            추이로만 표시했습니다.
+          </p>
+        </div>
+        <div class="cases">
+          <article class="case reveal">
+            <div class="case-visual g3">
+              <span class="tag">Case 01 · 업무 관리</span>
+              <div>
+                <div class="kpi">259<small>건</small></div>
+                <div class="kpi-cap">
+                  9개월간 기록·관리한 업무 (2025.07 ~ 2026.03)
+                </div>
+                <svg
+                  id="taskChart"
+                  viewBox="0 0 340 40"
+                  role="img"
+                  aria-label="업무 구성: 일반 업무 170건, 행사 제안 37건, 영수증·CS 28건, 이미지 변경 11건, 기타 13건"
+                ></svg>
+                <div class="legend" id="taskLegend"></div>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>브랜드사 2곳, 14개 채널의 업무를 한 장의 시트로</h3>
+              <ul class="case-meta">
+                <li>이피코리아</li>
+                <li>Google Sheets</li>
+              </ul>
+              <p>
+                업무마다 상태, 분류, 마감일, 메모를 남겼고, 일정 변경 시 그
+                이유까지 기록했습니다. 반복 실수가 생기던 업무는 체크리스트로
+                따로 만들어 매번 같은 순서로 확인했습니다.
+              </p>
+              <ul class="checklist">
+                <li>썸네일 변경 여부</li>
+                <li>사은품 안내 이미지 상단 노출</li>
+                <li>사은품 셋팅</li>
+                <li>재고 셋팅</li>
+              </ul>
+              <ul class="facts">
+                <li>
+                  <b>2개사</b
+                  ><span
+                    >대행사 소속으로 브랜드사 두 곳(켄뷰·유한양행 뷰티)의 업무를
+                    동시에 관리</span
+                  >
+                </li>
+                <li>
+                  <b>14개</b
+                  ><span
+                    >채널별 상품 등록·프로모션 일정을 한 시트에서 추적</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="case reveal">
+            <div class="case-visual g2">
+              <span class="tag">Case 02 · 협업 · 일정 조율</span>
+              <div>
+                <div class="kpi">×2.9</div>
+                <div class="kpi-cap">행사 진행 월 매출 (평소 월 평균 대비)</div>
+                <svg
+                  id="musinsaChart"
+                  viewBox="0 0 340 120"
+                  role="img"
+                  aria-label="행사가 열린 달에 매출이 크게 오른 월별 막대그래프"
+                ></svg>
+                <div class="legend">
+                  <span><i class="sw-on"></i>행사 진행 월</span
+                  ><span><i class="sw-off"></i>그 외</span>
+                </div>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>본사와 플랫폼 사이를 잇는 커뮤니케이션</h3>
+              <ul class="case-meta">
+                <li>무신사</li>
+                <li>2024 ~ 2026</li>
+              </ul>
+              <p>
+                본사의 캠페인 방향에 맞춰 행사 구성을 제안하고, 플랫폼 담당자와
+                쿠폰 지원 규모와 일정을 조율했습니다. 팝업 행사에서는 본사와
+                플랫폼 간 커뮤니케이션 창구를 맡았습니다.
+              </p>
+              <ul class="facts">
+                <li>
+                  <b>×2.8</b><span>2025.06 기획전 진행 월, 전월 대비 매출</span>
+                </li>
+                <li>
+                  <b>6회+</b
+                  ><span>팝업·콜라보·기획전 등 2년간 진행한 행사</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="case reveal">
+            <div class="case-visual g1">
+              <span class="tag">Case 03 · 채널 성장</span>
+              <div>
+                <div class="kpi">6위</div>
+                <div class="kpi-cap">
+                  30여 개 판매처 중 매출 순위 (2026년 1~5월)
+                </div>
+                <svg
+                  id="lotteChart"
+                  viewBox="0 0 340 120"
+                  role="img"
+                  aria-label="2025년 1월부터 2026년 5월까지 월별 매출이 꾸준히 상승한 추이"
+                ></svg>
+              </div>
+            </div>
+            <div class="case-body">
+              <h3>행사 조건 협의로 채널 성장에 기여</h3>
+              <ul class="case-meta">
+                <li>롯데아이몰</li>
+                <li>켄뷰</li>
+                <li>2023 하반기 ~ 2026.06</li>
+              </ul>
+              <p>
+                40대 주부·가족 단위 고객이 많은 채널이라 할인 체감이 구매를
+                좌우한다고 판단했습니다. 그래서 채널 담당자와 판매수수료,
+                판매가, 사은품 구성 협의를 맡아 행사 조건을 맞췄습니다.
+              </p>
+              <ul class="facts">
+                <li>
+                  <b>2.3→5.0%</b
+                  ><span
+                    >회사 전체 온라인 매출 중 채널 비중 (2025년 → 2026년, 각
+                    1~5월)</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="more">
+          <a href="./file/이력서_이지연.pdf" class="btn-outline"
+            >이력서 다운로드</a
+          >
+        </div>
+      </section>
+
+      <!-- CHANNELS: gray panel + horizontal slider -->
+      <section class="section container" id="channels">
+        <div class="panel reveal">
+          <div class="panel-head">
+            <h2>Worked With</h2>
+            <span class="pill">14 Channels</span>
+          </div>
+          <p class="panel-desc">
+            함께 일한 판매 채널입니다. 채널마다 다른 담당자, 다른 규칙에 맞춰
+            소통했습니다.
+          </p>
+          <div class="slider" id="chanSlider">
+            <ul class="track chan">
+              <li><span>01</span><b>무신사</b><small>패션 플랫폼</small></li>
+              <li><span>02</span><b>롯데아이몰</b><small>홈쇼핑몰</small></li>
+              <li><span>03</span><b>29CM</b><small>패션 플랫폼</small></li>
+              <li><span>04</span><b>롯데카드몰</b><small>제휴몰</small></li>
+              <li><span>05</span><b>신세계쇼핑</b><small>홈쇼핑몰</small></li>
+              <li><span>06</span><b>마미톡</b><small>육아 커머스</small></li>
+              <li><span>07</span><b>LF몰</b><small>종합몰</small></li>
+              <li><span>08</span><b>올웨이즈</b><small>소셜커머스</small></li>
+              <li>
+                <span>09</span><b>알리익스프레스</b><small>크로스보더</small>
+              </li>
+              <li><span>10</span><b>롯데온</b><small>종합몰</small></li>
+              <li><span>11</span><b>오늘의집</b><small>라이프스타일</small></li>
+              <li>
+                <span>12</span><b>카카오</b><small>선물하기·톡스토어</small>
+              </li>
+              <li><span>13</span><b>이베이</b><small>오픈마켓</small></li>
+              <li><span>14</span><b>홈앤쇼핑</b><small>홈쇼핑몰</small></li>
+            </ul>
+          </div>
+          <div class="slider-foot">
+            <div class="track-bar"><i></i></div>
+            <button type="button" class="arrow prev" aria-label="이전 채널">
+              ‹
+            </button>
+            <button type="button" class="arrow next" aria-label="다음 채널">
+              ›
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAREER: tinted panel + cards -->
+      <section class="section container" id="career">
+        <div class="career-wrap reveal">
+          <div class="panel-head">
+            <h2>Career</h2>
+            <a href="./file/이력서_이지연.pdf" class="btn-outline small"
+              >이력서 다운로드</a
+            >
+          </div>
+          <p class="panel-desc">
+            총 경력 7년 6개월. 디자인, 운영, MD를 거치며 가장 자신 있게 된 일은
+            기록하고, 정산하고, 일정을 맞추는 일이었습니다. 이제 그 일을 중심에
+            두고 일하려 합니다.
+          </p>
+          <ol class="career-list">
+            <li class="career-card">
+              <span class="t-date">2023.05 – 2026.06</span>
+              <h3>이피코리아</h3>
+              <span class="t-role">뷰티팀 사원 · 이커머스 운영 MD</span>
+              <p>
+                뷰티 브랜드의 온라인 채널 14곳 운영. 신규 채널 발굴·입점, 채널별
+                프로모션 기획과 일정 조율, 월 정산과 업무 관리.
+              </p>
+              <span class="t-badge">3년 2개월</span>
+            </li>
+            <li class="career-card">
+              <span class="t-date">2020.10 – 2021.07</span>
+              <h3>플렉스플레이코리아</h3>
+              <span class="t-role">MD개발 주임</span>
+              <p>
+                자사 홈페이지·온라인몰 운영과 고객 응대. 매출 활성화를 위한
+                자사몰 이벤트 기획과 디자인 업데이트.
+              </p>
+              <span class="t-badge">10개월</span>
+            </li>
+            <li class="career-card">
+              <span class="t-date">2018.01 – 2019.07</span>
+              <h3>에스엠유통</h3>
+              <span class="t-role">사원 · 이커머스 디자인</span>
+              <p>
+                판매 채널별 가이드에 맞춘 상품 상세페이지 제작, 프로모션
+                배너·이벤트 페이지 디자인.
+              </p>
+              <span class="t-badge">1년 7개월</span>
+            </li>
+            <li class="career-card">
+              <span class="t-date">2015.03 – 2017.01</span>
+              <h3>베이비윙크</h3>
+              <span class="t-role">사원 · 포토그래퍼</span>
+              <p>
+                촬영 결과물 보정·리터칭, 대량 이미지 데이터 관리와 최종 결과물
+                편집.
+              </p>
+              <span class="t-badge">1년 11개월</span>
+            </li>
+          </ol>
+          <dl class="creds">
+            <div>
+              <dt>자격증</dt>
+              <dd>GTQ (2012) · 사진기능사 (2012)</dd>
+            </div>
+            <div>
+              <dt>교육</dt>
+              <dd>
+                프론트엔드 취업아카데미 (2022) · UX/UI 프로페셔널 (2020) ·
+                편집디자인·디지털퍼블리싱 (2017)
+              </dd>
+            </div>
+            <div>
+              <dt>학력</dt>
+              <dd>인천재능대학교 사진영상미디어과 졸업 (2015)</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact container" id="contact">
+        <h2 class="reveal">Say Hello!</h2>
+        <p class="contact-text reveal">
+          꼼꼼한 기록과 원활한 조율이 필요한 자리라면,<br />함께 고민하며
+          성장하겠습니다.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:cs061049@gmail.com" class="btn">메일 보내기 →</a>
+          <a href="./file/이력서_이지연.pdf" class="btn btn-ghost"
+            >이력서 다운로드</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <nav class="f-links" aria-label="하단 메뉴">
+          <a href="#about">About</a><a href="#strengths">Strengths</a
+          ><a href="#works">Works</a><a href="#career">Career</a>
+        </nav>
+        <p class="f-info">
+          <a href="mailto:cs061049@gmail.com">cs061049@gmail.com</a
+          ><br />Designed &amp; coded by Ji yeon Lee · Ⓒ 2026
+        </p>
       </div>
-    </div>
-  </section>
+      <div class="f-logo">Ji yeon Lee</div>
+    </footer>
 
-  <!-- WORKS -->
-  <section class="projects inner" id="works">
-    <h2 class="serif-title sec-title reveal">Selected Works</h2>
-    <p class="sec-desc reveal d1">실제 업무 데이터로 확인한 결과입니다. 금액은 공개하지 않고 비율과 추이로만 표시했습니다.</p>
-    <div class="cases">
-      <article class="case svc-card">
-        <div class="case-visual g3">
-          <span class="tag">Case 01 · 업무 관리</span>
-          <div>
-            <div class="kpi">259<small style="font-size:.4em">건</small></div>
-            <div class="kpi-cap">9개월간 기록·관리한 업무 (2025.07 ~ 2026.03)</div>
-            <svg id="taskChart" viewBox="0 0 340 40" role="img" aria-label="업무 구성: 일반 업무 170건, 행사 제안 37건, 영수증·CS 28건, 이미지 변경 11건, 기타 13건"></svg>
-            <div class="legend" id="taskLegend" style="flex-wrap:wrap"></div>
-          </div>
-        </div>
-        <div class="case-body">
-          <span class="eyebrow">Operations</span>
-          <h3>브랜드사 2곳, 14개 채널의 업무를<br />한 장의 시트로</h3>
-          <ul class="case-meta"><li>이피코리아</li><li>Google Sheets</li></ul>
-          <p>업무마다 상태, 분류, 마감일, 메모를 남겼고, 일정 변경 시 그 이유까지 기록했습니다. 반복 실수가 생기던 업무는 체크리스트로 따로 만들어 매번 같은 순서로 확인했습니다.</p>
-          <ul class="checklist">
-            <li>썸네일 변경 여부</li>
-            <li>사은품 안내 이미지 상단 노출</li>
-            <li>사은품 셋팅</li>
-            <li>재고 셋팅</li>
-          </ul>
-          <ul class="facts">
-            <li><b>2개사</b><span>대행사 소속으로 브랜드사 두 곳(켄뷰·유한양행 뷰티)의 업무를 동시에 관리</span></li>
-            <li><b>14개</b><span>채널별 상품 등록·프로모션 일정을 한 시트에서 추적</span></li>
-          </ul>
-        </div>
-      </article>
+    <script>
+      // reveal on view
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("in");
+              io.unobserve(e.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
-      <article class="case svc-card">
-        <div class="case-visual g2">
-          <span class="tag">Case 02 · 협업 · 일정 조율</span>
-          <div>
-            <div class="kpi">×2.9</div>
-            <div class="kpi-cap">행사 진행 월 매출 (평소 월 평균 대비)</div>
-            <svg id="musinsaChart" viewBox="0 0 340 120" role="img" aria-label="행사가 열린 달에 매출이 크게 오른 월별 막대그래프"></svg>
-            <div class="legend"><span><i style="background:#fff"></i>행사 진행 월</span><span><i style="background:rgba(255,255,255,.4)"></i>그 외</span></div>
-          </div>
-        </div>
-        <div class="case-body">
-          <span class="eyebrow">Collaboration</span>
-          <h3>본사와 플랫폼 사이를 잇는<br />기획전·팝업 커뮤니케이션</h3>
-          <ul class="case-meta"><li>무신사</li><li>2024 ~ 2026</li></ul>
-          <p>본사의 캠페인 방향에 맞춰 행사 구성을 제안하고, 플랫폼 담당자와 쿠폰 지원 규모와 일정을 조율했습니다. 팝업 행사에서는 본사와 플랫폼 간 커뮤니케이션 창구를 맡았습니다.</p>
-          <ul class="facts">
-            <li><b>×2.8</b><span>2025.06 기획전 진행 월, 전월 대비 매출</span></li>
-            <li><b>6회+</b><span>팝업·콜라보·기획전 등 2년간 진행한 행사</span></li>
-          </ul>
-        </div>
-      </article>
+      // menu
+      const menu = document.getElementById("menu");
+      document.getElementById("menuOpen").onclick = () =>
+        menu.classList.add("open");
+      document.getElementById("menuClose").onclick = () =>
+        menu.classList.remove("open");
+      menu
+        .querySelectorAll("a")
+        .forEach((a) =>
+          a.addEventListener("click", () => menu.classList.remove("open")),
+        );
 
-      <article class="case svc-card">
-        <div class="case-visual g1">
-          <span class="tag">Case 03 · 채널 성장</span>
-          <div>
-            <div class="kpi">6위</div>
-            <div class="kpi-cap">30여 개 판매처 중 매출 순위 (2026년 1~5월)</div>
-            <svg id="lotteChart" viewBox="0 0 340 120" role="img" aria-label="2025년 1월부터 2026년 5월까지 월별 매출이 꾸준히 상승한 추이"></svg>
-          </div>
-        </div>
-        <div class="case-body">
-          <span class="eyebrow">Channel growth</span>
-          <h3>행사 조건 협의로<br />채널 성장에 기여</h3>
-          <ul class="case-meta"><li>롯데아이몰</li><li>켄뷰</li><li>2023 하반기 ~ 2026.06</li></ul>
-          <p>40대 주부·가족 단위 고객이 많은 채널이라 할인 체감이 구매를 좌우한다고 판단했습니다. 그래서 채널 담당자와 판매수수료, 판매가, 사은품 구성 협의를 맡아 행사 조건을 맞췄습니다.</p>
-          <ul class="facts">
-            <li><b>2.3→5.0%</b><span>회사 전체 온라인 매출 중 채널 비중 (2025년 → 2026년, 각 1~5월)</span></li>
-          </ul>
-        </div>
-      </article>
-    </div>
-  </section>
+      // sliders: progress bar + arrows
+      document.querySelectorAll(".slider").forEach((s) => {
+        const foot = s.nextElementSibling;
+        const thumb = foot.querySelector(".track-bar i");
+        const prev = foot.querySelector(".prev"),
+          next = foot.querySelector(".next");
+        const step = () => {
+          const c = s.querySelector(".track").children;
+          return c.length > 1
+            ? c[1].offsetLeft - c[0].offsetLeft
+            : s.clientWidth;
+        };
+        const update = () => {
+          const max = s.scrollWidth - s.clientWidth;
+          foot.classList.toggle("static", max < 4);
+          thumb.style.width = `${(s.clientWidth / s.scrollWidth) * 100}%`;
+          thumb.style.left = `${(s.scrollLeft / s.scrollWidth) * 100}%`;
+          prev.disabled = s.scrollLeft < 4;
+          next.disabled = s.scrollLeft > max - 4;
+        };
+        prev.onclick = () => s.scrollBy({ left: -step(), behavior: "smooth" });
+        next.onclick = () => s.scrollBy({ left: step(), behavior: "smooth" });
+        s.addEventListener("scroll", update, { passive: true });
+        addEventListener("resize", update);
+        update();
+      });
 
-  <!-- CHANNELS -->
-  <section class="partners inner">
-    <h2 class="serif-title sec-title reveal">Worked With</h2>
-    <p class="sec-desc reveal d1">함께 일한 판매 채널입니다. 채널마다 다른 담당자, 다른 규칙에 맞춰 소통했습니다.</p>
-    <ul class="chan reveal">
-      <li><b>무신사</b><small>패션 플랫폼</small></li>
-      <li><b>롯데아이몰</b><small>홈쇼핑몰</small></li>
-      <li><b>29CM</b><small>패션 플랫폼</small></li>
-      <li><b>롯데카드몰</b><small>제휴몰</small></li>
-      <li><b>신세계쇼핑</b><small>홈쇼핑몰</small></li>
-      <li><b>마미톡</b><small>육아 커머스</small></li>
-      <li><b>LF몰</b><small>종합몰</small></li>
-      <li><b>올웨이즈</b><small>소셜커머스</small></li>
-      <li><b>알리익스프레스</b><small>크로스보더</small></li>
-      <li><b>롯데온</b><small>종합몰</small></li>
-      <li><b>오늘의집</b><small>라이프스타일</small></li>
-      <li><b>카카오</b><small>선물하기·톡스토어</small></li>
-      <li><b>이베이</b><small>오픈마켓</small></li>
-      <li><b>홈앤쇼핑</b><small>홈쇼핑몰</small></li>
-    </ul>
-  </section>
+      // charts (monthly 2025.01–2026.05, relative shape only)
+      const NS = "http://www.w3.org/2000/svg";
+      const el = (tag, attrs) => {
+        const n = document.createElementNS(NS, tag);
+        for (const k in attrs) n.setAttribute(k, attrs[k]);
+        return n;
+      };
+      const W = 340,
+        H = 120,
+        P = 6;
+      const xAt = (i, n) => P + ((W - P * 2) * i) / (n - 1);
 
-  <!-- CAREER -->
-  <section class="career inner" id="career">
-    <h2 class="serif-title sec-title reveal">Career</h2>
-    <p class="sec-desc reveal d1">총 경력 7년 6개월. 디자인, 운영, MD를 거치며 가장 자신 있게 된 일은 기록하고, 정산하고, 일정을 맞추는 일이었습니다. 이제 그 일을 중심에 두고 일하려 합니다.</p>
-    <ol class="timeline">
-      <li class="reveal"><span class="t-date">2023.05 –<br />2026.06</span><div><h3>이피코리아</h3><span class="t-role">뷰티팀 사원 · 이커머스 운영 MD</span><p>리스테린·아비노 등 켄뷰, 유한양행 뷰티 브랜드의 온라인 채널 14곳 운영. 신규 채널 발굴·입점, 채널별 프로모션 기획과 일정 조율, 월 정산과 업무 관리.</p></div><span class="t-badge">3년 2개월</span></li>
-      <li class="reveal"><span class="t-date">2020.10 –<br />2021.07</span><div><h3>플렉스플레이코리아</h3><span class="t-role">MD개발 주임</span><p>자사 홈페이지·온라인몰 운영과 고객 응대. 매출 활성화를 위한 자사몰 이벤트 기획과 디자인 업데이트.</p></div><span class="t-badge">10개월</span></li>
-      <li class="reveal"><span class="t-date">2018.01 –<br />2019.07</span><div><h3>에스엠유통</h3><span class="t-role">사원 · 이커머스 디자인</span><p>판매 채널별 가이드에 맞춘 상품 상세페이지 제작, 프로모션 배너·이벤트 페이지 디자인.</p></div><span class="t-badge">1년 7개월</span></li>
-      <li class="reveal"><span class="t-date">2015.03 –<br />2017.01</span><div><h3>베이비윙크</h3><span class="t-role">사원 · 포토그래퍼</span><p>촬영 결과물 보정·리터칭, 대량 이미지 데이터 관리와 최종 결과물 편집.</p></div><span class="t-badge">1년 11개월</span></li>
-    </ol>
-    <dl class="creds reveal">
-      <div><dt>자격증</dt><dd>GTQ (2012) · 사진기능사 (2012)</dd></div>
-      <div><dt>교육</dt><dd>프론트엔드 취업아카데미 (2022) · UX/UI 프로페셔널 (2020) · 편집디자인·디지털퍼블리싱 (2017)</dd></div>
-      <div><dt>학력</dt><dd>인천재능대학교 사진영상미디어과 졸업 (2015)</dd></div>
-    </dl>
-  </section>
+      (() => {
+        const d = [
+          5.5, 16.4, 14.3, 14.8, 15.9, 14.0, 13.5, 16.4, 17.2, 18.4, 19.0, 26.3,
+          34.4, 27.1, 37.2, 35.6, 35.0,
+        ];
+        const svg = document.getElementById("lotteChart"),
+          n = d.length,
+          max = 40;
+        const yAt = (v) => H - P - ((H - P * 2) * v) / max;
+        const pts = d.map(
+          (v, i) => `${xAt(i, n).toFixed(1)},${yAt(v).toFixed(1)}`,
+        );
+        svg.appendChild(
+          el("path", {
+            d: `M${pts.join(" L")} L${xAt(n - 1, n)},${H - P} L${P},${H - P} Z`,
+            fill: "#fff",
+            "fill-opacity": ".18",
+          }),
+        );
+        svg.appendChild(
+          el("polyline", {
+            points: pts.join(" "),
+            fill: "none",
+            stroke: "#fff",
+            "stroke-width": 2.4,
+            "stroke-linejoin": "round",
+            "stroke-linecap": "round",
+          }),
+        );
+        svg.appendChild(
+          el("circle", {
+            cx: xAt(n - 1, n),
+            cy: yAt(d[n - 1]),
+            r: 4.5,
+            fill: "#fff",
+          }),
+        );
+      })();
 
-  <!-- CONTACT -->
-  <section class="contact inner" id="contact">
-    <h2 class="serif-title reveal">Say Hello!</h2>
-    <div style="margin-top:40px">
-      <span class="fill-line">꼼꼼한 기록과 원활한 조율이 필요한 자리라면,</span>
-      <span class="fill-line">함께 고민하며 성장하겠습니다.</span>
-    </div>
-    <div class="contact-actions">
-      <a href="mailto:cs061049@gmail.com" class="btn">메일 보내기 →</a>
-      <a href="./file/이력서_이지연.pdf" class="btn btn-ghost">이력서 다운로드</a>
-    </div>
-  </section>
-</main>
+      (() => {
+        const d = [
+          7.4, 7.3, 8.4, 3.9, 3.0, 8.7, 3.4, 2.6, 3.1, 4.9, 6.6, 2.8, 2.5, 3.9,
+          7.5, 2.1, 8.9,
+        ];
+        const hits = [5, 14, 16];
+        const svg = document.getElementById("musinsaChart"),
+          n = d.length,
+          max = 10;
+        const slot = (W - P * 2) / n,
+          bw = slot * 0.62;
+        d.forEach((v, i) => {
+          const h = ((H - P * 2) * v) / max;
+          svg.appendChild(
+            el("rect", {
+              x: (P + slot * i + (slot - bw) / 2).toFixed(1),
+              y: (H - P - h).toFixed(1),
+              width: bw.toFixed(1),
+              height: h.toFixed(1),
+              rx: 2.5,
+              fill: hits.includes(i) ? "#fff" : "rgba(255,255,255,.4)",
+            }),
+          );
+        });
+      })();
 
-<footer>
-  <div class="footer-logo reveal">Ji yeon Lee.</div>
-  <div class="footer-bottom">
-    <div><a href="mailto:cs061049@gmail.com">cs061049@gmail.com</a><br />Designed &amp; coded by Ji yeon Lee · Ⓒ 2026</div>
-    <div class="footer-links"><a href="#strengths">Strengths</a><a href="#works">Works</a><a href="#career">Career</a></div>
-  </div>
-</footer>
-
-<script>
-  // reveal on view
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal, .svc-card').forEach((el) => io.observe(el));
-
-  // menu
-  const menu = document.getElementById('menu');
-  document.getElementById('menuOpen').onclick = () => menu.classList.add('open');
-  document.getElementById('menuClose').onclick = () => menu.classList.remove('open');
-  menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => menu.classList.remove('open')));
-
-  // charts (monthly 2025.01–2026.05, relative shape only)
-  const NS = 'http://www.w3.org/2000/svg';
-  const el = (tag, attrs) => { const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
-  const W = 340, H = 120, P = 6;
-  const xAt = (i, n) => P + (W - P * 2) * i / (n - 1);
-
-  (() => {
-    const d = [5.5,16.4,14.3,14.8,15.9,14.0,13.5,16.4,17.2,18.4,19.0,26.3,34.4,27.1,37.2,35.6,35.0];
-    const svg = document.getElementById('lotteChart'), n = d.length, max = 40;
-    const yAt = (v) => H - P - (H - P * 2) * v / max;
-    const pts = d.map((v, i) => `${xAt(i, n).toFixed(1)},${yAt(v).toFixed(1)}`);
-    svg.appendChild(el('path', { d: `M${pts.join(' L')} L${xAt(n - 1, n)},${H - P} L${P},${H - P} Z`, fill: '#fff', 'fill-opacity': '.18' }));
-    svg.appendChild(el('polyline', { points: pts.join(' '), fill: 'none', stroke: '#fff', 'stroke-width': 2.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
-    svg.appendChild(el('circle', { cx: xAt(n - 1, n), cy: yAt(d[n - 1]), r: 4.5, fill: '#fff' }));
-  })();
-
-  (() => {
-    const d = [7.4,7.3,8.4,3.9,3.0,8.7,3.4,2.6,3.1,4.9,6.6,2.8,2.5,3.9,7.5,2.1,8.9];
-    const hits = [5, 14, 16];
-    const svg = document.getElementById('musinsaChart'), n = d.length, max = 10;
-    const slot = (W - P * 2) / n, bw = slot * .62;
-    d.forEach((v, i) => {
-      const h = (H - P * 2) * v / max;
-      svg.appendChild(el('rect', { x: (P + slot * i + (slot - bw) / 2).toFixed(1), y: (H - P - h).toFixed(1), width: bw.toFixed(1), height: h.toFixed(1), rx: 2.5,
-        fill: hits.includes(i) ? '#fff' : 'rgba(255,255,255,.4)' }));
-    });
-  })();
-
-  (() => {
-    const parts = [['일반 업무',170,'#fff'],['행사 제안',37,'#b899ff'],['영수증·CS',28,'#61c7ff'],['이미지 변경',11,'#ff6bf2'],['기타',13,'#6b6c72']];
-    const total = parts.reduce((s, p) => s + p[1], 0), svg = document.getElementById('taskChart'), lg = document.getElementById('taskLegend');
-    let x = 0; const gap = 3;
-    parts.forEach(([name, v, c]) => {
-      const w = (W - gap * (parts.length - 1)) * v / total;
-      svg.appendChild(el('rect', { x: x.toFixed(1), y: 4, width: w.toFixed(1), height: 32, rx: 4, fill: c }));
-      x += w + gap;
-      const s = document.createElement('span'); s.innerHTML = `<i style="background:${c}"></i>${name} ${v}`; lg.appendChild(s);
-    });
-  })();
-
-  const header = document.getElementById('header');
-  const progress = document.getElementById('progress');
-  const values = document.getElementById('values');
-  const vCard = document.getElementById('vCard');
-  const steps = vCard.querySelectorAll('.v-step');
-  const dots = vCard.querySelectorAll('.v-dots i');
-  const fills = document.querySelectorAll('.fill-line');
-  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-
-  function onScroll() {
-    const y = scrollY, vh = innerHeight;
-    header.classList.toggle('scrolled', y > 40);
-    progress.style.transform = `scaleX(${y / (document.documentElement.scrollHeight - vh)})`;
-
-    // values card: grow during first 30%, then step through 3 items
-    const r = values.getBoundingClientRect();
-    const p = clamp(-r.top / (r.height - vh));
-    const g = clamp(p / 0.3);
-    const minS = Math.min(420, innerWidth * 0.8, vh * 0.8);
-    vCard.style.setProperty('--w', `${minS + (innerWidth - minS) * g}px`);
-    vCard.style.setProperty('--h', `${minS + (vh - minS) * g}px`);
-    vCard.style.setProperty('--r', `${48 * (1 - g)}px`);
-    vCard.style.setProperty('--content', g > 0.9 ? 1 : 0);
-    const idx = Math.min(2, Math.floor(clamp((p - 0.3) / 0.7) * 3));
-    steps.forEach((s, i) => s.classList.toggle('active', i === idx));
-    dots.forEach((d, i) => d.classList.toggle('on', i === idx));
-
-    // text fill
-    fills.forEach((el) => {
-      const b = el.getBoundingClientRect();
-      const f = clamp((vh * 0.85 - b.top) / (vh * 0.45));
-      el.style.setProperty('--fill', `${f * 100}%`);
-    });
-  }
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('resize', onScroll);
-  onScroll();
-</script>
-</body>
+      (() => {
+        const parts = [
+          ["일반 업무", 170, "#fff"],
+          ["행사 제안", 37, "#b5b5b5"],
+          ["영수증·CS", 28, "#828282"],
+          ["이미지 변경", 11, "#5a5a5a"],
+          ["기타", 13, "#3a3a3a"],
+        ];
+        const total = parts.reduce((s, p) => s + p[1], 0),
+          svg = document.getElementById("taskChart"),
+          lg = document.getElementById("taskLegend");
+        let x = 0;
+        const gap = 3;
+        parts.forEach(([name, v, c]) => {
+          const w = ((W - gap * (parts.length - 1)) * v) / total;
+          svg.appendChild(
+            el("rect", {
+              x: x.toFixed(1),
+              y: 4,
+              width: w.toFixed(1),
+              height: 32,
+              rx: 4,
+              fill: c,
+            }),
+          );
+          x += w + gap;
+          const s = document.createElement("span"),
+            i = document.createElement("i");
+          i.style.background = c;
+          s.append(i, `${name} ${v}`);
+          lg.appendChild(s);
+        });
+      })();
+    </script>
+  </body>
 </html>
