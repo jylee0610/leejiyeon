@@ -66,6 +66,8 @@ section[id] { scroll-margin-top: 96px; }
 .pill { font-size: 14px; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { height: 34px; padding: 0 14px; border-radius: 6px; background: #fff; border: 1px solid var(--line); display: inline-flex; align-items: center; font-size: 14px; font-weight: 500; }
+.chips .chip-sub { color: var(--muted); font-weight: 400; gap: 8px; }
+.chips .chip-sub small { font-size: 12px; color: var(--soft); }
 
 /* sliders */
 .slider { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
@@ -148,12 +150,17 @@ section[id] { scroll-margin-top: 96px; }
 .split-card.tools p { font-size: 15px; line-height: 1.7; color: var(--muted); max-width: 30em; }
 
 /* works */
-.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); align-items: start; }
-.case-visual { border-radius: var(--radius); aspect-ratio: 4 / 3.6; padding: clamp(20px, 2vw, 32px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; color: #fff; background: var(--ink); }
+.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 64px var(--gap); align-items: start; }
+.case-visual { border-radius: var(--radius); aspect-ratio: 16 / 11; padding: clamp(20px, 2vw, 32px); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; color: #fff; background: var(--ink); }
 .case-visual .tag { font-size: 13px; color: rgba(255,255,255,.6); }
 .case-visual .kpi { font-weight: 700; font-size: clamp(48px, 4.4vw, 76px); line-height: 1; letter-spacing: -.04em; }
 .case-visual .kpi small { font-size: .36em; margin-left: .12em; letter-spacing: 0; }
-.case-visual .kpi-cap { font-size: 13px; color: rgba(255,255,255,.6); margin-top: 8px; }
+.case-visual .kpi-cap { font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.6); margin-top: 8px; }
+.case-visual .kpi-cap + .kpi-cap { margin-top: 2px; color: rgba(255,255,255,.85); }
+.case-visual .kpi-text { font-size: clamp(40px, 3.6vw, 60px); }
+.chan-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
+.chan-chips li { height: 30px; padding: 0 12px; border-radius: 6px; border: 1px solid rgba(255,255,255,.35); display: inline-flex; align-items: center; font-size: 13px; }
+.chan-chips li:first-child { background: #fff; color: var(--ink); border-color: #fff; font-weight: 600; }
 .case-visual svg { width: 100%; height: auto; display: block; margin-top: 14px; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: rgba(255,255,255,.6); margin-top: 8px; }
 .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; vertical-align: 0; }
@@ -193,6 +200,9 @@ section[id] { scroll-margin-top: 96px; }
 .t-role { margin-top: 4px; font-size: 14px; font-weight: 500; }
 .career-card p { margin: 14px 0 20px; font-size: 14px; line-height: 1.7; color: var(--muted); }
 .t-badge { margin-top: auto; font-size: 13px; font-weight: 600; }
+.career-card .t-leave { margin: -8px 0 20px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.65; color: var(--muted); }
+.career-gap { margin-top: var(--gap); padding: 16px 24px; border: 1px dashed var(--line); border-radius: var(--radius); display: grid; grid-template-columns: 10em 1fr; gap: 16px; align-items: baseline; }
+.career-gap p { font-size: 14px; line-height: 1.7; color: var(--muted); }
 .creds { margin-top: var(--gap); border-top: 1px solid var(--ink); display: grid; grid-template-columns: 1fr 2fr 1.4fr; gap: 24px; padding-top: 20px; }
 .creds dt { font-size: 13px; font-weight: 700; }
 .creds dd { margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--muted); }
@@ -240,6 +250,7 @@ section[id] { scroll-margin-top: 96px; }
   .case-body { padding-top: 20px; }
   .case-visual { aspect-ratio: auto; }
   .career-list { grid-template-columns: 1fr; }
+  .career-gap { grid-template-columns: 1fr; gap: 6px; padding: 16px 20px; }
   .panel-head { flex-wrap: wrap; }
   .split-card { min-height: 0; padding-top: 96px; }
   .contact-actions .btn { flex: 1 1 100%; }
